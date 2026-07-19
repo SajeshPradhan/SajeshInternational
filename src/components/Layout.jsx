@@ -4,9 +4,14 @@ import { Outlet, Link, useLocation } from 'react-router-dom';
 export default function Layout() {
   const location = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  
+
   const closeMenu = () => setMobileMenuOpen(false);
-  
+
+  const isActive = (path) => {
+    if (path === '/') return location.pathname === '/';
+    return location.pathname.startsWith(path);
+  };
+
   return (
     <div className="app-container">
       <header className="header">
@@ -14,18 +19,21 @@ export default function Layout() {
           <Link to="/" className="logo" onClick={closeMenu}>
             Sajesh International
           </Link>
-          
+
           {/* Desktop Nav */}
           <nav className="nav-links">
-            <Link to="/" className={`nav-link ${location.pathname === '/' ? 'active' : ''}`}>Home</Link>
-            <Link to="/about" className={`nav-link ${location.pathname === '/about' ? 'active' : ''}`}>About Us</Link>
-            <Link to="/products" className={`nav-link ${location.pathname.startsWith('/products') ? 'active' : ''}`}>Products</Link>
-            <Link to="/contact" className={`nav-link ${location.pathname === '/contact' ? 'active' : ''}`}>Contact Us</Link>
+            <Link to="/" className={`nav-link ${isActive('/') ? 'active' : ''}`}>Home</Link>
+            <Link to="/about" className={`nav-link ${isActive('/about') ? 'active' : ''}`}>About Us</Link>
+            <Link to="/products" className={`nav-link ${isActive('/products') ? 'active' : ''}`}>Products</Link>
+            <Link to="/vehicles" className={`nav-link nav-link-vehicle ${isActive('/vehicles') ? 'active' : ''}`}>
+              By Vehicle
+            </Link>
+            <Link to="/contact" className={`nav-link ${isActive('/contact') ? 'active' : ''}`}>Contact Us</Link>
           </nav>
-          
+
           {/* Mobile Hamburger Icon */}
-          <button 
-            className="mobile-menu-btn" 
+          <button
+            className="mobile-menu-btn"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle Menu"
           >
@@ -33,28 +41,55 @@ export default function Layout() {
           </button>
         </div>
       </header>
-      
+
       {/* Mobile Nav Overlay */}
       <div className={`mobile-nav-overlay ${mobileMenuOpen ? 'open' : ''}`}>
         <div className="mobile-nav-links">
-          <Link to="/" className={`mobile-nav-link ${location.pathname === '/' ? 'active' : ''}`} onClick={closeMenu}>Home</Link>
-          <Link to="/about" className={`mobile-nav-link ${location.pathname === '/about' ? 'active' : ''}`} onClick={closeMenu}>About Us</Link>
-          <Link to="/products" className={`mobile-nav-link ${location.pathname.startsWith('/products') ? 'active' : ''}`} onClick={closeMenu}>Products</Link>
-          <Link to="/contact" className={`mobile-nav-link ${location.pathname === '/contact' ? 'active' : ''}`} onClick={closeMenu}>Contact Us</Link>
+          <Link to="/" className={`mobile-nav-link ${isActive('/') ? 'active' : ''}`} onClick={closeMenu}>Home</Link>
+          <Link to="/about" className={`mobile-nav-link ${isActive('/about') ? 'active' : ''}`} onClick={closeMenu}>About Us</Link>
+          <Link to="/products" className={`mobile-nav-link ${isActive('/products') ? 'active' : ''}`} onClick={closeMenu}>Products</Link>
+          <Link to="/vehicles" className={`mobile-nav-link ${isActive('/vehicles') ? 'active' : ''}`} onClick={closeMenu}>
+            By Vehicle
+          </Link>
+          <Link to="/contact" className={`mobile-nav-link ${isActive('/contact') ? 'active' : ''}`} onClick={closeMenu}>Contact Us</Link>
         </div>
       </div>
-      
+
       <main className="main-content">
         <Outlet />
       </main>
-      
+
       <footer className="footer">
-        <div style={{ maxWidth: '1200px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-          <h3 style={{ margin: 0, color: 'var(--color-primary)' }}>Sajesh International Trading Pvt. Ltd.</h3>
-          <p style={{ margin: 0 }}>Bagmati Province, Banasthali, Kathmandu, Nepal</p>
-          <p style={{ margin: 0 }}>📞 +977 9851098055 | ✉️ suren@sajeshintl.com.np</p>
-          <div style={{ marginTop: '2rem', fontSize: '0.8rem', opacity: 0.6 }}>
-            © 2026 Sajesh International. All Rights Reserved.
+        <div className="footer-inner">
+          <div className="footer-brand">
+            <h3>Sajesh International Trading Pvt. Ltd.</h3>
+            <p>Premium automobile spare parts distributor across Nepal</p>
+          </div>
+          <div className="footer-links">
+            <div className="footer-col">
+              <h4>Navigation</h4>
+              <Link to="/">Home</Link>
+              <Link to="/about">About Us</Link>
+              <Link to="/products">Products</Link>
+              <Link to="/vehicles">By Vehicle</Link>
+            </div>
+            <div className="footer-col">
+              <h4>Contact</h4>
+              <a href="tel:+9779851098055">+977 9851098055</a>
+              <a href="tel:+9779841553889">+977 9841553889</a>
+              <a href="mailto:suren@sajeshintl.com.np">suren@sajeshintl.com.np</a>
+              <a href="mailto:spdn@sajeshintl.com.np">spdn@sajeshintl.com.np</a>
+            </div>
+            <div className="footer-col">
+              <h4>Address</h4>
+              <p>Bagmati Province, Banasthali</p>
+              <p>Kathmandu, Nepal</p>
+              <p>P.O. Box: 5767</p>
+              <p>WeChat: Surendra-Pradhan</p>
+            </div>
+          </div>
+          <div className="footer-bottom">
+            © {new Date().getFullYear()} Sajesh International. All Rights Reserved.
           </div>
         </div>
       </footer>
