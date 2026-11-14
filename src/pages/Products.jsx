@@ -26,14 +26,14 @@ const staticHighlights = [
 ];
 
 export default function Products() {
-  const [activeCategory, setActiveCategory] = useState('All');
+  const [activeCategory, setActiveCategory] = useState('All Parts');
   const [searchQuery, setSearchQuery] = useState('');
   
-  // Setup categories
-  const categories = ['All', ...data.categories.map(c => c.name)];
+  // Static category nav
+  const categories = ['All Parts', 'Filters', 'Brake Shoe', 'Shock Absorbers', 'Brake Pad', 'Glass'];
 
   const filteredProducts = data.products.filter(product => {
-    const matchesCategory = activeCategory === 'All' || (product.categories && product.categories.includes(activeCategory));
+    const matchesCategory = activeCategory === 'All Parts' || (product.categories && product.categories.includes(activeCategory));
     const matchesSearch = product.name.toLowerCase().includes(searchQuery.toLowerCase());
     return matchesCategory && matchesSearch;
   });
@@ -126,7 +126,7 @@ export default function Products() {
         ) : (
           <div style={{ padding: '2rem', textAlign: 'center', gridColumn: '1 / -1' }}>
             <p style={{ fontSize: '1.2rem', color: 'var(--color-text-secondary)' }}>No products found matching your search.</p>
-            <button className="btn-primary" style={{ width: 'auto', marginTop: '1rem' }} onClick={() => { setSearchQuery(''); setActiveCategory('All'); }}>Clear Filters</button>
+            <button className="btn-primary" style={{ width: 'auto', marginTop: '1rem' }} onClick={() => { setSearchQuery(''); setActiveCategory('All Parts'); }}>Clear Filters</button>
           </div>
         )}
       </div>

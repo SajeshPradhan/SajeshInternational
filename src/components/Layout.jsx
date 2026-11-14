@@ -1,15 +1,35 @@
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import { Outlet, Link, useLocation } from 'react-router-dom';
 
 export default function Layout() {
   const location = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [productsOpen, setProductsOpen] = useState(false);
+  const hoverTimeout = useRef(null);
 
   const closeMenu = () => setMobileMenuOpen(false);
 
   const isActive = (path) => {
     if (path === '/') return location.pathname === '/';
     return location.pathname.startsWith(path);
+  };
+
+  const productCategories = [
+    { label: 'All Parts', slug: 'all-parts' },
+    { label: 'Filters', slug: 'filters' },
+    { label: 'Brake Shoe', slug: 'brake-shoe' },
+    { label: 'Shock Absorbers', slug: 'shock-absorbers' },
+    { label: 'Brake Pad', slug: 'brake-pad' },
+    { label: 'Glass', slug: 'glass' },
+  ];
+
+  const handleMouseEnter = () => {
+    clearTimeout(hoverTimeout.current);
+    setProductsOpen(true);
+  };
+
+  const handleMouseLeave = () => {
+    hoverTimeout.current = setTimeout(() => setProductsOpen(false), 150);
   };
 
   return (
@@ -24,7 +44,30 @@ export default function Layout() {
           <nav className="nav-links">
             <Link to="/" className={`nav-link ${isActive('/') ? 'active' : ''}`}>Home</Link>
             <Link to="/about" className={`nav-link ${isActive('/about') ? 'active' : ''}`}>About Us</Link>
-            <Link to="/products" className={`nav-link ${isActive('/products') ? 'active' : ''}`}>Products</Link>
+            {/* Products dropdown */}
+            <div
+              className={`nav-dropdown-wrapper ${isActive('/products') ? 'active' : ''}`}
+              onMouseEnter={handleMouseEnter}
+              onMouseLeave={handleMouseLeave}
+            >
+              <span className="nav-link nav-dropdown-trigger">
+                Products <i className="fa-solid fa-chevron-down nav-chevron"></i>
+              </span>
+              {productsOpen && (
+                <div className="nav-dropdown-menu" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
+                  {productCategories.map(cat => (
+                    <Link
+                      key={cat.slug}
+                      to={`/products?category=${cat.slug}`}
+                      className="nav-dropdown-item"
+                      onClick={() => setProductsOpen(false)}
+                    >
+                      {cat.label}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
             <Link to="/vehicles" className={`nav-link nav-link-vehicle ${isActive('/vehicles') ? 'active' : ''}`}>
               By Vehicle
             </Link>

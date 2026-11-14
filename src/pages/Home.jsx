@@ -9,6 +9,7 @@ const galleryImages = [
   { src: '/assets/WhatsApp-Image-2023-12-28-at-7.47.42-PM.jpeg', label: 'Wheel Disc' },
   { src: '/assets/photo1.jpg', label: 'Our Products' },
   { src: '/assets/photo2.jpg', label: 'Spare Parts' },
+  { src: '/assets/dfsk-ev-parts.avif', label: 'Spare Partss added ' },
 ];
 
 export default function Home() {
