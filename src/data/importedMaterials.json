@@ -1,0 +1,306 @@
+[
+  {
+    "id": "mat-1",
+    "partName": "Front Brake Pad Set",
+    "cleanTitle": "Front Brake Pad Set (04465-26420)",
+    "partNumber": "04465-26420",
+    "description": "Front Axle / Disc Brake (2KD / 5L)",
+    "status": "Available",
+    "categoryId": "brake-system",
+    "categoryName": "Brake System",
+    "subcategory": "Brake Pads & Shoes",
+    "brand": "SNB Brand",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Brake System",
+    "image": null,
+    "price": "NPR 2,450"
+  },
+  {
+    "id": "mat-2",
+    "partName": "Rear Brake Shoe Set",
+    "cleanTitle": "Rear Brake Shoe Set (04495-26240)",
+    "partNumber": "04495-26240",
+    "description": "Rear Axle / Drum Brake",
+    "status": "Available",
+    "categoryId": "brake-system",
+    "categoryName": "Brake System",
+    "subcategory": "Brake Pads & Shoes",
+    "brand": "Toyota Genuine",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Brake System",
+    "image": null,
+    "price": "NPR 3,200"
+  },
+  {
+    "id": "mat-3",
+    "partName": "Air Filter Element Sub-Assy",
+    "cleanTitle": "Air Filter Element Sub-Assy (17801-30070)",
+    "partNumber": "17801-30070",
+    "description": "Engine Air Intake (2KD / 5L)",
+    "status": "Available",
+    "categoryId": "filters",
+    "categoryName": "Filters",
+    "subcategory": "Air Filters",
+    "brand": "Toyota Genuine",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Filters",
+    "image": null,
+    "price": "NPR 1,650"
+  },
+  {
+    "id": "mat-4",
+    "partName": "Cabin A/C Filter",
+    "cleanTitle": "Cabin A/C Filter (87139-30040)",
+    "partNumber": "87139-30040",
+    "description": "Dashboard A/C Blower Box",
+    "status": "Available",
+    "categoryId": "filters",
+    "categoryName": "Filters",
+    "subcategory": "Cabin A/C Filters",
+    "brand": "OEM Certified",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Filters",
+    "image": null,
+    "price": "NPR 950"
+  },
+  {
+    "id": "mat-5",
+    "partName": "Front Shock Absorber Strut",
+    "cleanTitle": "Front Shock Absorber Strut (344203)",
+    "partNumber": "344203",
+    "description": "Front LH / RH (Heavy Duty Gas)",
+    "status": "Available",
+    "categoryId": "suspension-steering",
+    "categoryName": "Suspension & Steering",
+    "subcategory": "Shock Absorbers",
+    "brand": "KYB Japan",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Suspension & Steering",
+    "image": null,
+    "price": "NPR 3,800"
+  },
+  {
+    "id": "mat-6",
+    "partName": "Rear Shock Absorber",
+    "cleanTitle": "Rear Shock Absorber (344100)",
+    "partNumber": "344100",
+    "description": "Rear LH / RH",
+    "status": "Available",
+    "categoryId": "suspension-steering",
+    "categoryName": "Suspension & Steering",
+    "subcategory": "Shock Absorbers",
+    "brand": "KYB Japan",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Suspension & Steering",
+    "image": null,
+    "price": "NPR 3,600"
+  },
+  {
+    "id": "mat-7",
+    "partName": "Front Wheel Hub & Bearing Assembly",
+    "cleanTitle": "Front Wheel Hub & Bearing Assembly (43502-26040)",
+    "partNumber": "43502-26040",
+    "description": "Front Wheel Axle",
+    "status": "Available",
+    "categoryId": "wheels-bearings",
+    "categoryName": "Wheels, Hubs & Bearings",
+    "subcategory": "Hub Assemblies",
+    "brand": "Taiho Japan",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Wheels, Hubs & Bearings",
+    "image": null,
+    "price": "NPR 4,500"
+  },
+  {
+    "id": "mat-8",
+    "partName": "Axle Roller Bearing",
+    "cleanTitle": "Axle Roller Bearing (90363-40068)",
+    "partNumber": "90363-40068",
+    "description": "Rear Axle Shaft",
+    "status": "Available",
+    "categoryId": "wheels-bearings",
+    "categoryName": "Wheels, Hubs & Bearings",
+    "subcategory": "Wheel & Axle Bearings",
+    "brand": "Toyota Genuine",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Wheels, Hubs & Bearings",
+    "image": null,
+    "price": "NPR 2,100"
+  },
+  {
+    "id": "mat-9",
+    "partName": "Timing Belt (1KD / 2KD / 5L)",
+    "cleanTitle": "Timing Belt (1KD / 2KD / 5L) (13568-39016)",
+    "partNumber": "13568-39016",
+    "description": "97RU25 Camshaft Drive",
+    "status": "Available",
+    "categoryId": "engine-transmission",
+    "categoryName": "Engine & Transmission",
+    "subcategory": "Timing & Drive Belts",
+    "brand": "Toyota Genuine",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Engine & Transmission",
+    "image": null,
+    "price": "NPR 2,850"
+  },
+  {
+    "id": "mat-10",
+    "partName": "Cylinder Head Gasket",
+    "cleanTitle": "Cylinder Head Gasket (11115-54130)",
+    "partNumber": "11115-54130",
+    "description": "Toyota 5L 3.0L Diesel Engine",
+    "status": "Available",
+    "categoryId": "engine-transmission",
+    "categoryName": "Engine & Transmission",
+    "subcategory": "Cylinder Heads & Gaskets",
+    "brand": "Toyota Genuine",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Engine & Transmission",
+    "image": null,
+    "price": "NPR 3,400"
+  },
+  {
+    "id": "mat-11",
+    "partName": "Front Windshield Glass (Laminated)",
+    "cleanTitle": "Front Windshield Glass (Laminated) (56111-26010)",
+    "partNumber": "56111-26010",
+    "description": "Front Windscreen (Laminated Safety Glass)",
+    "status": "Available",
+    "categoryId": "body-glass",
+    "categoryName": "Body & Glass",
+    "subcategory": "Windshields & Front Glass",
+    "brand": "OEM Certified",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Body & Glass",
+    "image": null,
+    "price": "NPR 7,500"
+  },
+  {
+    "id": "mat-12",
+    "partName": "Left Headlight Assembly",
+    "cleanTitle": "Left Headlight Assembly (81150-26180)",
+    "partNumber": "81150-26180",
+    "description": "Front Left Side (LH)",
+    "status": "Available",
+    "categoryId": "body-glass",
+    "categoryName": "Body & Glass",
+    "subcategory": "Lights & Mirrors",
+    "brand": "OEM Certified",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Body & Glass",
+    "image": null,
+    "price": "NPR 4,200"
+  },
+  {
+    "id": "mat-13",
+    "partName": "Toyota Genuine Universal Joint Kit",
+    "cleanTitle": "Toyota Genuine Universal Joint Kit (04371-60071)",
+    "partNumber": "04371-60071",
+    "description": "Propeller Driveshaft Universal Kit",
+    "status": "Available",
+    "categoryId": "genuine-items",
+    "categoryName": "Genuine Items",
+    "subcategory": "Engine Overhaul & Universal Kits",
+    "brand": "Toyota Genuine",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Genuine Items",
+    "image": null,
+    "price": "NPR 2,600"
+  },
+  {
+    "id": "mat-14",
+    "partName": "Front Brake Pad (KYC EV)",
+    "cleanTitle": "Front Brake Pad (KYC EV) (KYC-BP-01)",
+    "partNumber": "KYC-BP-01",
+    "description": "Front Caliper (KYC Electric Van)",
+    "status": "Available",
+    "categoryId": "brake-system",
+    "categoryName": "Brake System",
+    "subcategory": "Brake Pads & Shoes",
+    "brand": "KYC OEM",
+    "origin": "OEM",
+    "vehicles": [
+      "kyc-ev"
+    ],
+    "sourceProduct": "Brake System",
+    "image": null,
+    "price": "NPR 2,200"
+  },
+  {
+    "id": "mat-15",
+    "partName": "Front Brake Rotor Disc (DFSK EC36)",
+    "cleanTitle": "Front Brake Rotor Disc (DFSK EC36) (DFSK-RD-01)",
+    "partNumber": "DFSK-RD-01",
+    "description": "Front Wheel Disc (DFSK EC36 Electric)",
+    "status": "Available",
+    "categoryId": "brake-system",
+    "categoryName": "Brake System",
+    "subcategory": "Rotor Discs & Drums",
+    "brand": "DFSK OEM",
+    "origin": "OEM",
+    "vehicles": [
+      "dfsk-ev"
+    ],
+    "sourceProduct": "Brake System",
+    "image": null,
+    "price": "NPR 2,900"
+  },
+  {
+    "id": "mat-16",
+    "partName": "Front Brake Pad Set (Foton EV)",
+    "cleanTitle": "Front Brake Pad Set (Foton EV) (FT-BP-01)",
+    "partNumber": "FT-BP-01",
+    "description": "Front Caliper (Foton Electric Van)",
+    "status": "Available",
+    "categoryId": "brake-system",
+    "categoryName": "Brake System",
+    "subcategory": "Brake Pads & Shoes",
+    "brand": "Foton OEM",
+    "origin": "OEM",
+    "vehicles": [
+      "foton-ev"
+    ],
+    "sourceProduct": "Brake System",
+    "image": null,
+    "price": "NPR 2,300"
+  }
+]

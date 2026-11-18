@@ -2,16 +2,6 @@ import data from '../data.json';
 import { Link } from 'react-router-dom';
 import { vehicles } from '../data/vehicleData';
 
-const galleryImages = [
-  { src: '/assets/WhatsApp-Image-2023-12-28-at-7.48.36-PM.jpeg', label: 'Parts Warehouse' },
-  { src: '/assets/WhatsApp-Image-2023-12-28-at-7.48.34-PM-1.jpeg', label: 'Stock Inventory' },
-  { src: '/assets/WhatsApp-Image-2023-12-28-at-7.48.29-PM.jpeg', label: 'Quality Parts' },
-  { src: '/assets/WhatsApp-Image-2023-12-28-at-7.47.42-PM.jpeg', label: 'Wheel Disc' },
-  { src: '/assets/photo1.jpg', label: 'Our Products' },
-  { src: '/assets/photo2.jpg', label: 'Spare Parts' },
-  { src: '/assets/dfsk-ev-parts.avif', label: 'Spare Partss added ' },
-];
-
 export default function Home() {
   const featuredProducts = data.products.slice(0, 4);
 
@@ -67,12 +57,14 @@ export default function Home() {
           {vehicles.map(vehicle => (
             <Link
               key={vehicle.id}
-              to={`/vehicles/${vehicle.id}`}
+              to={`/vehicles?vehicle=${vehicle.id}`}
               className="vehicle-mini-card"
               style={{ '--vm-color': vehicle.color, '--vm-accent': vehicle.accentColor }}
             >
-              <div className="vehicle-mini-image" style={{ background: vehicle.color }}>
-                <img src={vehicle.image} alt={vehicle.name} />
+              <div className="vehicle-mini-icon-box" style={{ background: vehicle.color }}>
+                <span className="vehicle-mini-brand-symbol" style={{ color: vehicle.accentColor }}>
+                  {vehicle.brandLogo}
+                </span>
               </div>
               <div className="vehicle-mini-info">
                 <span className="vehicle-mini-badge" style={{ background: vehicle.accentColor }}>
@@ -85,21 +77,33 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Photo Gallery */}
+      {/* Why Choose Us */}
       <section className="home-section">
         <div className="section-header">
-          <h2 className="section-title">Our Inventory</h2>
-          <p className="section-subtitle">Real stock from our Banasthali warehouse</p>
+          <h2 className="section-title">Why Choose Sajesh International</h2>
+          <p className="section-subtitle">Your reliable partner for commercial auto parts and fleet maintenance</p>
         </div>
-        <div className="gallery-grid">
-          {galleryImages.map((img, i) => (
-            <div key={i} className="gallery-item">
-              <img src={img.src} alt={img.label} />
-              <div className="gallery-overlay">
-                <span>{img.label}</span>
-              </div>
-            </div>
-          ))}
+        <div className="features-grid">
+          <div className="feature-card">
+            <div className="feature-icon">🛡️</div>
+            <h3>100% Genuine & OEM</h3>
+            <p>Direct importer of certified OEM and genuine factory replacement parts with verified quality.</p>
+          </div>
+          <div className="feature-card">
+            <div className="feature-icon">🏬</div>
+            <h3>Banasthali Central Stock</h3>
+            <p>Massive inventory ready for immediate pickup or dispatch from our Kathmandu warehouse.</p>
+          </div>
+          <div className="feature-card">
+            <div className="feature-icon">🚚</div>
+            <h3>Nepal-Wide Dispatch</h3>
+            <p>Prompt express courier and cargo delivery to all 7 provinces and major transport hubs.</p>
+          </div>
+          <div className="feature-card">
+            <div className="feature-icon">💼</div>
+            <h3>Wholesale Pricing</h3>
+            <p>Competitive rates tailored for fleet operators, garages, dealers, and transport companies.</p>
+          </div>
         </div>
       </section>
 
@@ -113,22 +117,17 @@ export default function Home() {
           {featuredProducts.map(product => (
             <div key={product.id} className="product-card">
               <div className="product-image-container">
-                {product.imageUrl ? (
-                  <img src={product.imageUrl} alt={product.name} className="product-image" />
-                ) : (
-                  <span className="product-image-placeholder">No Image</span>
-                )}
+                <span className="product-image-placeholder">{product.category}</span>
               </div>
-
               <div className="product-meta">
                 <span className="product-category-text">{product.category}</span>
                 <span className="product-rating">★ 4.9</span>
               </div>
-
               <div className="product-title">{product.name}</div>
-
               <div className="product-footer">
-                <Link to={`/products/${product.slug}`} className="btn-primary">View Details</Link>
+                <Link to={`/products/${product.slug}`} className="btn-primary">
+                  View Details
+                </Link>
               </div>
             </div>
           ))}
