@@ -616,15 +616,15 @@ export function getCategoryCounts(vehicleId) {
  */
 export function getWhatsAppInquiryUrl(material, vehicleName = 'Toyota Hiace 3.0L') {
   const phone = '9779841553889';
-  const text = `Hello Sajesh International, I am inquiring about this spare part from your website:
-• Item: ${material.cleanTitle || material.partName}
-• Vehicle: ${vehicleName}
-• Category: ${material.categoryName} (${material.subcategory})
-• Brand: ${material.brand} (${material.origin})
-${material.description ? `• Details: ${material.description}` : ''}
-${material.partNumber ? `• Part No: ${material.partNumber}` : ''}
-${material.price ? `• Price: ${material.price}` : ''}
-Please let me know about current availability and order confirmation. Thank you!`;
+  const lines = [
+    'Hello Sajesh International, I am inquiring about this spare part from your website:',
+    `• Item: ${material.cleanTitle || material.partName}`,
+    `• Vehicle: ${vehicleName}`,
+    `• Category: ${material.categoryName}`,
+    material.partNumber ? `• Part No: ${material.partNumber}` : null,
+    material.price ? `• Price: ${material.price}` : null,
+    'Please let me know about current availability and order confirmation. Thank you!'
+  ].filter(Boolean);
 
-  return `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+  return `https://wa.me/${phone}?text=${encodeURIComponent(lines.join('\n'))}`;
 }

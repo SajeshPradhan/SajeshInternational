@@ -30,8 +30,6 @@ export default function Vehicles() {
 
   // Sidebar filters inside materials view (matching boodmo reference)
   const [materialSearchText, setMaterialSearchText] = useState('');
-  const [selectedOrigin, setSelectedOrigin] = useState('all'); // 'all', 'OEM', 'Aftermarket'
-  const [selectedBrand, setSelectedBrand] = useState('all');
   const [selectedSubcategory, setSelectedSubcategory] = useState(subcategoryParam || 'all');
   const [availableOnly, setAvailableOnly] = useState(false);
   const [sortBy, setSortBy] = useState('best-match');
@@ -74,8 +72,6 @@ export default function Vehicles() {
     }
     setSearchParams(params);
     setMaterialSearchText('');
-    setSelectedOrigin('all');
-    setSelectedBrand('all');
     setAvailableOnly(false);
   };
 
@@ -85,16 +81,12 @@ export default function Vehicles() {
     params.delete('sub');
     setSearchParams(params);
     setMaterialSearchText('');
-    setSelectedOrigin('all');
-    setSelectedBrand('all');
     setSelectedSubcategory('all');
     setAvailableOnly(false);
   };
 
   const handleResetFilters = () => {
     setMaterialSearchText('');
-    setSelectedOrigin('all');
-    setSelectedBrand('all');
     setSelectedSubcategory('all');
     setAvailableOnly(false);
     setSortBy('best-match');
@@ -123,8 +115,6 @@ export default function Vehicles() {
       vehicleId: activeVehicle.id,
       categoryId: activeCategory.id,
       subcategory: selectedSubcategory,
-      origin: selectedOrigin,
-      brand: selectedBrand,
       search: materialSearchText,
       availableOnly: availableOnly
     });
@@ -136,35 +126,7 @@ export default function Vehicles() {
     }
 
     return list;
-  }, [activeCategory, activeVehicle.id, selectedSubcategory, selectedOrigin, selectedBrand, materialSearchText, availableOnly, sortBy]);
-
-  // Available brands in the active category
-  const availableBrands = useMemo(() => {
-    if (!activeCategory) return [];
-    const allInCat = filterMaterials({
-      vehicleId: activeVehicle.id,
-      categoryId: activeCategory.id
-    });
-    const counts = {};
-    allInCat.forEach(m => {
-      if (m.brand && m.brand.trim()) {
-        counts[m.brand] = (counts[m.brand] || 0) + 1;
-      }
-    });
-    return Object.entries(counts).map(([name, count]) => ({ name, count }));
-  }, [activeCategory, activeVehicle.id]);
-
-  // Origin counts in active category
-  const originCounts = useMemo(() => {
-    if (!activeCategory) return { oem: 0, aftermarket: 0 };
-    const allInCat = filterMaterials({
-      vehicleId: activeVehicle.id,
-      categoryId: activeCategory.id
-    });
-    const oem = allInCat.filter(m => m.origin === 'OEM').length;
-    const aftermarket = allInCat.filter(m => m.origin === 'Aftermarket').length;
-    return { oem, aftermarket };
-  }, [activeCategory, activeVehicle.id]);
+  }, [activeCategory, activeVehicle.id, selectedSubcategory, materialSearchText, availableOnly, sortBy]);
 
   return (
     <div className="vehicles-page-wrapper">
@@ -324,33 +286,12 @@ export default function Vehicles() {
             )}
           </nav>
 
-          {/* Main Title Banner with OEM quick filters */}
+          {/* Main Title Banner */}
           <div className="boodmo-title-header">
             <h1 className="boodmo-page-title">
               {selectedSubcategory !== 'all' ? selectedSubcategory : activeCategory.name} Parts for{' '}
               <span className="vehicle-highlight">{activeVehicle.name.toUpperCase()}</span>
             </h1>
-
-            <div className="boodmo-header-badges">
-              <button
-                onClick={() => setSelectedOrigin(selectedOrigin === 'OEM' ? 'all' : 'OEM')}
-                className={`boodmo-badge-btn ${selectedOrigin === 'OEM' ? 'active' : ''}`}
-              >
-                OEM parts ({originCounts.oem})
-              </button>
-              <button
-                onClick={() => setSelectedOrigin(selectedOrigin === 'Aftermarket' ? 'all' : 'Aftermarket')}
-                className={`boodmo-badge-btn ${selectedOrigin === 'Aftermarket' ? 'active' : ''}`}
-              >
-                Aftermarket ({originCounts.aftermarket})
-              </button>
-              <button
-                onClick={() => setSelectedOrigin('all')}
-                className="boodmo-badge-btn"
-              >
-                OEM Catalog for {activeVehicle.name}
-              </button>
-            </div>
           </div>
 
           {/* Two-Column Layout: Sidebar Filters + Products Grid with Images */}
@@ -363,38 +304,6 @@ export default function Vehicles() {
                   <button onClick={handleResetFilters} className="btn-reset-filters">
                     RESET
                   </button>
-                </div>
-
-                {/* Origin Filter */}
-                <div className="filter-group">
-                  <h4 className="filter-group-title">Origin</h4>
-                  <label className="filter-check-item">
-                    <input
-                      type="radio"
-                      name="origin-filter"
-                      checked={selectedOrigin === 'all'}
-                      onChange={() => setSelectedOrigin('all')}
-                    />
-                    <span>All Origins</span>
-                  </label>
-                  <label className="filter-check-item">
-                    <input
-                      type="radio"
-                      name="origin-filter"
-                      checked={selectedOrigin === 'OEM'}
-                      onChange={() => setSelectedOrigin('OEM')}
-                    />
-                    <span>OEM Genuine ({originCounts.oem})</span>
-                  </label>
-                  <label className="filter-check-item">
-                    <input
-                      type="radio"
-                      name="origin-filter"
-                      checked={selectedOrigin === 'Aftermarket'}
-                      onChange={() => setSelectedOrigin('Aftermarket')}
-                    />
-                    <span>Aftermarket ({originCounts.aftermarket})</span>
-                  </label>
                 </div>
 
                 {/* Vehicle Selection dropdowns like reference */}
@@ -439,33 +348,6 @@ export default function Vehicles() {
                     </span>
                   </label>
                 </div>
-
-                {/* Brand Filter */}
-                {availableBrands.length > 0 && (
-                  <div className="filter-group">
-                    <h4 className="filter-group-title">Brand</h4>
-                    <label className="filter-check-item">
-                      <input
-                        type="radio"
-                        name="brand-filter"
-                        checked={selectedBrand === 'all'}
-                        onChange={() => setSelectedBrand('all')}
-                      />
-                      <span>All Brands</span>
-                    </label>
-                    {availableBrands.map(b => (
-                      <label key={b.name} className="filter-check-item">
-                        <input
-                          type="radio"
-                          name="brand-filter"
-                          checked={selectedBrand === b.name}
-                          onChange={() => setSelectedBrand(b.name)}
-                        />
-                        <span>{b.name} ({b.count})</span>
-                      </label>
-                    ))}
-                  </div>
-                )}
 
                 {/* Category & Subcategories Navigation */}
                 <div className="filter-group">
@@ -596,18 +478,6 @@ export default function Vehicles() {
                     <button onClick={() => setSelectedSubcategory('all')} className="chip-remove">×</button>
                   </span>
                 )}
-                {selectedOrigin !== 'all' && (
-                  <span className="active-chip">
-                    Origin: <strong>{selectedOrigin}</strong>
-                    <button onClick={() => setSelectedOrigin('all')} className="chip-remove">×</button>
-                  </span>
-                )}
-                {selectedBrand !== 'all' && (
-                  <span className="active-chip">
-                    Brand: <strong>{selectedBrand}</strong>
-                    <button onClick={() => setSelectedBrand('all')} className="chip-remove">×</button>
-                  </span>
-                )}
                 <button onClick={handleResetFilters} className="btn-reset-chips">
                   RESET FILTERS
                 </button>
@@ -710,9 +580,8 @@ export default function Vehicles() {
                     <thead>
                       <tr>
                         <th style={{ width: '80px' }}>Image</th>
-                        <th>Item Details / Part Name</th>
-                        <th>Specification / Position</th>
-                        <th>Brand & Origin</th>
+                        <th>Part Name</th>
+                        <th>Part No.</th>
                         <th>Status</th>
                         <th style={{ textAlign: 'right' }}>Actions</th>
                       </tr>
@@ -743,31 +612,20 @@ export default function Vehicles() {
                               <div className="mat-part-title" onClick={() => setQuickViewPart(mat)}>
                                 {mat.cleanTitle || mat.partName}
                               </div>
-                              {mat.partNumber && (
-                                <div className="mat-part-number">
-                                  Part #: <code>{mat.partNumber}</code>
-                                </div>
-                              )}
-                              <div className="mat-source-product">
-                                Group: {mat.subcategory}
-                              </div>
                             </td>
 
                             <td className="mat-cell-desc">
-                              <span className="mat-spec-tag">{mat.description}</span>
-                            </td>
-
-                            <td className="mat-cell-brand">
-                              <span className="mat-brand-tag">{mat.brand}</span>
-                              <span className={`mat-origin-badge ${mat.origin === 'OEM' ? 'oem' : 'aftermarket'}`}>
-                                {mat.origin}
-                              </span>
+                              {mat.partNumber ? (
+                                <code>{mat.partNumber}</code>
+                              ) : (
+                                <span style={{ color: '#94a3b8' }}>—</span>
+                              )}
                             </td>
 
                             <td className="mat-cell-status">
                               <span className={`mat-status-pill ${isAvailable ? 'available' : 'inquire'}`}>
                                 <span className="mat-status-dot"></span>
-                                {isAvailable ? 'AVAILABLE' : 'INQUIRE'}
+                                {isAvailable ? 'In Stock' : 'Inquire'}
                               </span>
                             </td>
 
@@ -826,48 +684,27 @@ export default function Vehicles() {
                   <img src={quickViewPart.image} alt={quickViewPart.partName} className="part-modal-img" />
                 ) : (
                   <div className="part-modal-img-placeholder">
-                    <DummyPartPlaceholder categoryId={quickViewPart.categoryId} size={80} label="Dummy Image • Upload Later" />
+                    <DummyPartPlaceholder categoryId={quickViewPart.categoryId} size={80} compact />
                   </div>
                 )}
-                <span className={`modal-origin-badge ${quickViewPart.origin === 'OEM' ? 'oem' : 'aftermarket'}`}>
-                  {quickViewPart.origin} Certified
-                </span>
               </div>
 
               <div className="part-modal-info-col">
                 <div className="modal-category-crumb">
-                  {activeVehicle.name} • {quickViewPart.categoryName} • {quickViewPart.subcategory}
+                  {quickViewPart.categoryName}
                 </div>
 
                 <h2 className="part-modal-title">{quickViewPart.cleanTitle || quickViewPart.partName}</h2>
 
-                {quickViewPart.partNumber && (
-                  <div className="part-modal-code">
-                    OEM Part #: <code>{quickViewPart.partNumber}</code>
-                  </div>
-                )}
-
                 <div className="part-modal-specs">
                   <div className="modal-spec-row">
-                    <span className="spec-label">Brand:</span>
-                    <span className="spec-value">{quickViewPart.brand}</span>
-                  </div>
-                  <div className="modal-spec-row">
-                    <span className="spec-label">Origin:</span>
-                    <span className="spec-value">{quickViewPart.origin}</span>
-                  </div>
-                  <div className="modal-spec-row">
-                    <span className="spec-label">Fitment:</span>
-                    <span className="spec-value">{activeVehicle.name} (3.0L / Diesel / 2KD / 5L)</span>
-                  </div>
-                  <div className="modal-spec-row">
-                    <span className="spec-label">Description:</span>
-                    <span className="spec-value">{quickViewPart.description}</span>
+                    <span className="spec-label">Part No:</span>
+                    <span className="spec-value">{quickViewPart.partNumber || 'N/A'}</span>
                   </div>
                   <div className="modal-spec-row">
                     <span className="spec-label">Stock Status:</span>
                     <span className="spec-value text-success">
-                      ● {quickViewPart.status === 'Available' ? 'In Stock (Banasthali Warehouse)' : 'Special Order Upon Request'}
+                      ● {quickViewPart.status === 'Available' ? 'In Stock' : 'Inquire'}
                     </span>
                   </div>
                 </div>
@@ -879,7 +716,7 @@ export default function Vehicles() {
                     rel="noopener noreferrer"
                     className="btn-modal-whatsapp"
                   >
-                    <i className="fa-brands fa-whatsapp"></i> Inquire Price & Availability
+                    <i className="fa-brands fa-whatsapp"></i> Inquire
                   </a>
                   <a
                     href="tel:9841553889"

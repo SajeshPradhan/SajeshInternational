@@ -37,7 +37,7 @@ export default function ProductDetails() {
               <img src={material.image} alt={material.partName} />
             ) : (
               <div className="placeholder" style={{ width: '100%', height: '100%' }}>
-                <DummyPartPlaceholder categoryId={material.categoryId} size={96} label="Dummy Image • Upload Later" />
+                <DummyPartPlaceholder categoryId={material.categoryId} size={96} compact />
               </div>
             )}
           </div>
@@ -45,13 +45,12 @@ export default function ProductDetails() {
           <div className="product-details-info">
             <div className="meta-info">
               <span className="category-tag">{material.categoryName}</span>
-              <span className="rating-tag">{material.origin} • {material.subcategory}</span>
             </div>
 
             <h1>{material.partName}</h1>
-            <p className="price-tag">
-              {material.partNumber ? `Part No: ${material.partNumber}` : 'Contact for Wholesale Pricing'}
-            </p>
+            {material.partNumber && (
+              <p className="price-tag">Part No: {material.partNumber}</p>
+            )}
 
             <div className="specs-box">
               <div className="spec-item">
@@ -59,28 +58,15 @@ export default function ProductDetails() {
                 <span className="spec-value">{material.categoryName}</span>
               </div>
               <div className="spec-item">
-                <span className="spec-label">Sub-Category</span>
-                <span className="spec-value">{material.subcategory}</span>
-              </div>
-              <div className="spec-item">
                 <span className="spec-label">Part No.</span>
-                <span className="spec-value">{material.partNumber || 'Inquire with Part Name'}</span>
-              </div>
-              <div className="spec-item">
-                <span className="spec-label">Brand / Origin</span>
-                <span className="spec-value">{material.brand} ({material.origin})</span>
+                <span className="spec-value">{material.partNumber || 'N/A'}</span>
               </div>
               <div className="spec-item">
                 <span className="spec-label">Availability</span>
                 <span className="spec-value text-success">
-                  {material.status === 'Available' ? 'In Stock (Banasthali Warehouse)' : 'Inquire'}
+                  ● {material.status === 'Available' ? 'In Stock' : 'Inquire'}
                 </span>
               </div>
-            </div>
-
-            <h3>Description & Fitment</h3>
-            <div className="description-content">
-              <p>{material.description}</p>
             </div>
 
             <div className="actions" style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
