@@ -611,20 +611,29 @@ export function getCategoryCounts(vehicleId) {
   return counts;
 }
 
+const WHATSAPP_NUMBER = '9779841553889';
+
+function formatPartInquiryLine(material) {
+  const partNo = (material?.partNumber || '').trim();
+  if (partNo && partNo.toUpperCase() !== 'N/A') {
+    return `Part No: ${partNo}`;
+  }
+  return `Part: ${material?.cleanTitle || material?.partName || ''}`;
+}
+
 /**
  * Generates WhatsApp inquiry link for a specific material
  */
-export function getWhatsAppInquiryUrl(material, vehicleName = 'Toyota Hiace 3.0L') {
-  const phone = '9779841553889';
-  const lines = [
-    'Hello Sajesh International, I am inquiring about this spare part from your website:',
-    `• Item: ${material.cleanTitle || material.partName}`,
-    `• Vehicle: ${vehicleName}`,
-    `• Category: ${material.categoryName}`,
-    material.partNumber ? `• Part No: ${material.partNumber}` : null,
-    material.price ? `• Price: ${material.price}` : null,
-    'Please let me know about current availability and order confirmation. Thank you!'
-  ].filter(Boolean);
+export function getWhatsAppInquiryUrl(material) {
+  const message = `Hello Sajesh International, I'm interested in this part.\n${formatPartInquiryLine(material)}`;
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
 
-  return `https://wa.me/${phone}?text=${encodeURIComponent(lines.join('\n'))}`;
+/**
+ * Generates WhatsApp inquiry link for multiple selected parts
+ */
+export function getWhatsAppMultiInquiryUrl(materials = []) {
+  const lines = materials.map(formatPartInquiryLine);
+  const message = `Hello Sajesh International, I'm interested in these parts.\n${lines.join('\n')}`;
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
