@@ -1,9 +1,17 @@
-import data from '../data.json';
 import { Link } from 'react-router-dom';
 import { vehicles } from '../data/vehicleData';
+import { CATEGORIES, getMaterials, getCategoryCounts } from '../data/materialsData';
+import { CategoryIcon, DummyPartPlaceholder } from '../components/CategoryIcons';
 
 export default function Home() {
-  const featuredProducts = data.products.slice(0, 4);
+  const allMaterials = getMaterials();
+  const categoryCounts = getCategoryCounts('jumbo-hiace');
+
+  // Pick one featured item from key categories
+  const featuredProducts = CATEGORIES
+    .map(cat => allMaterials.find(m => m.categoryId === cat.id))
+    .filter(Boolean)
+    .slice(0, 4);
 
   return (
     <div>
@@ -107,6 +115,27 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Browse by Category (Exact Excel Categories) */}
+      <section className="home-section">
+        <div className="section-header">
+          <h2 className="section-title">Spare Parts Categories</h2>
+          <Link to="/vehicles" className="section-link">Browse all →</Link>
+        </div>
+        <div className="home-categories-grid">
+          {CATEGORIES.map(cat => (
+            <Link
+              key={cat.id}
+              to={`/vehicles?category=${cat.id}`}
+              className="home-category-card"
+            >
+              <CategoryIcon categoryId={cat.id} size={56} />
+              <div className="home-category-name">{cat.name}</div>
+              <div className="home-category-count">{categoryCounts[cat.id] || 0} Items</div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
       {/* Featured Products */}
       <section className="home-section">
         <div className="section-header">
@@ -114,18 +143,24 @@ export default function Home() {
           <Link to="/products" className="section-link">View all →</Link>
         </div>
         <div className="products-grid">
-          {featuredProducts.map(product => (
-            <div key={product.id} className="product-card">
+          {featuredProducts.map(item => (
+            <div key={item.id} className="product-card">
               <div className="product-image-container">
-                <span className="product-image-placeholder">{product.category}</span>
+                {item.image ? (
+                  <img src={item.image} alt={item.partName} className="product-image" />
+                ) : (
+                  <DummyPartPlaceholder categoryId={item.categoryId} size={58} />
+                )}
               </div>
               <div className="product-meta">
-                <span className="product-category-text">{product.category}</span>
-                <span className="product-rating">★ 4.9</span>
+                <span className="product-category-text">{item.categoryName}</span>
+                {item.partNumber && (
+                  <span className="product-partno-chip">#{item.partNumber}</span>
+                )}
               </div>
-              <div className="product-title">{product.name}</div>
+              <div className="product-title">{item.partName}</div>
               <div className="product-footer">
-                <Link to={`/products/${product.slug}`} className="btn-primary">
+                <Link to={`/products/${item.id}`} className="btn-primary">
                   View Details
                 </Link>
               </div>

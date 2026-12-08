@@ -1,5 +1,6 @@
 import { useState, useRef } from 'react';
 import { Outlet, Link, useLocation } from 'react-router-dom';
+import { CATEGORIES } from '../data/materialsData';
 
 export default function Layout() {
   const location = useLocation();
@@ -15,12 +16,8 @@ export default function Layout() {
   };
 
   const productCategories = [
-    { label: 'All Parts', slug: 'all-parts' },
-    { label: 'Filters', slug: 'filters' },
-    { label: 'Brake Shoe', slug: 'brake-shoe' },
-    { label: 'Shock Absorbers', slug: 'shock-absorbers' },
-    { label: 'Brake Pad', slug: 'brake-pad' },
-    { label: 'Glass', slug: 'glass' },
+    { label: 'All Parts', id: 'all' },
+    ...CATEGORIES.map(c => ({ label: c.name, id: c.id })),
   ];
 
   const handleMouseEnter = () => {
@@ -57,8 +54,8 @@ export default function Layout() {
                 <div className="nav-dropdown-menu" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
                   {productCategories.map(cat => (
                     <Link
-                      key={cat.slug}
-                      to={`/products?category=${cat.slug}`}
+                      key={cat.id}
+                      to={cat.id === 'all' ? '/products' : `/products?category=${cat.id}`}
                       className="nav-dropdown-item"
                       onClick={() => setProductsOpen(false)}
                     >

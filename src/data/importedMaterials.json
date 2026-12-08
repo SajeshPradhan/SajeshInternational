@@ -1,306 +1,902 @@
 [
   {
     "id": "mat-1",
-    "partName": "Front Brake Pad Set",
-    "cleanTitle": "Front Brake Pad Set (04465-26420)",
-    "partNumber": "04465-26420",
-    "description": "Front Axle / Disc Brake (2KD / 5L)",
-    "status": "Available",
-    "categoryId": "brake-system",
-    "categoryName": "Brake System",
-    "subcategory": "Brake Pads & Shoes",
-    "brand": "SNB Brand",
-    "origin": "Aftermarket",
-    "vehicles": [
-      "jumbo-hiace"
-    ],
-    "sourceProduct": "Brake System",
-    "image": null,
-    "price": "NPR 2,450"
-  },
-  {
-    "id": "mat-2",
-    "partName": "Rear Brake Shoe Set",
-    "cleanTitle": "Rear Brake Shoe Set (04495-26240)",
-    "partNumber": "04495-26240",
-    "description": "Rear Axle / Drum Brake",
-    "status": "Available",
-    "categoryId": "brake-system",
-    "categoryName": "Brake System",
-    "subcategory": "Brake Pads & Shoes",
-    "brand": "Toyota Genuine",
-    "origin": "OEM",
-    "vehicles": [
-      "jumbo-hiace"
-    ],
-    "sourceProduct": "Brake System",
-    "image": null,
-    "price": "NPR 3,200"
-  },
-  {
-    "id": "mat-3",
-    "partName": "Air Filter Element Sub-Assy",
-    "cleanTitle": "Air Filter Element Sub-Assy (17801-30070)",
-    "partNumber": "17801-30070",
-    "description": "Engine Air Intake (2KD / 5L)",
-    "status": "Available",
-    "categoryId": "filters",
-    "categoryName": "Filters",
-    "subcategory": "Air Filters",
-    "brand": "Toyota Genuine",
-    "origin": "OEM",
-    "vehicles": [
-      "jumbo-hiace"
-    ],
-    "sourceProduct": "Filters",
-    "image": null,
-    "price": "NPR 1,650"
-  },
-  {
-    "id": "mat-4",
-    "partName": "Cabin A/C Filter",
-    "cleanTitle": "Cabin A/C Filter (87139-30040)",
-    "partNumber": "87139-30040",
-    "description": "Dashboard A/C Blower Box",
-    "status": "Available",
-    "categoryId": "filters",
-    "categoryName": "Filters",
-    "subcategory": "Cabin A/C Filters",
-    "brand": "OEM Certified",
-    "origin": "Aftermarket",
-    "vehicles": [
-      "jumbo-hiace"
-    ],
-    "sourceProduct": "Filters",
-    "image": null,
-    "price": "NPR 950"
-  },
-  {
-    "id": "mat-5",
-    "partName": "Front Shock Absorber Strut",
-    "cleanTitle": "Front Shock Absorber Strut (344203)",
-    "partNumber": "344203",
-    "description": "Front LH / RH (Heavy Duty Gas)",
-    "status": "Available",
-    "categoryId": "suspension-steering",
-    "categoryName": "Suspension & Steering",
-    "subcategory": "Shock Absorbers",
-    "brand": "KYB Japan",
-    "origin": "Aftermarket",
-    "vehicles": [
-      "jumbo-hiace"
-    ],
-    "sourceProduct": "Suspension & Steering",
-    "image": null,
-    "price": "NPR 3,800"
-  },
-  {
-    "id": "mat-6",
-    "partName": "Rear Shock Absorber",
-    "cleanTitle": "Rear Shock Absorber (344100)",
-    "partNumber": "344100",
-    "description": "Rear LH / RH",
-    "status": "Available",
-    "categoryId": "suspension-steering",
-    "categoryName": "Suspension & Steering",
-    "subcategory": "Shock Absorbers",
-    "brand": "KYB Japan",
-    "origin": "Aftermarket",
-    "vehicles": [
-      "jumbo-hiace"
-    ],
-    "sourceProduct": "Suspension & Steering",
-    "image": null,
-    "price": "NPR 3,600"
-  },
-  {
-    "id": "mat-7",
-    "partName": "Front Wheel Hub & Bearing Assembly",
-    "cleanTitle": "Front Wheel Hub & Bearing Assembly (43502-26040)",
-    "partNumber": "43502-26040",
-    "description": "Front Wheel Axle",
-    "status": "Available",
-    "categoryId": "wheels-bearings",
-    "categoryName": "Wheels, Hubs & Bearings",
-    "subcategory": "Hub Assemblies",
-    "brand": "Taiho Japan",
-    "origin": "OEM",
-    "vehicles": [
-      "jumbo-hiace"
-    ],
-    "sourceProduct": "Wheels, Hubs & Bearings",
-    "image": null,
-    "price": "NPR 4,500"
-  },
-  {
-    "id": "mat-8",
-    "partName": "Axle Roller Bearing",
-    "cleanTitle": "Axle Roller Bearing (90363-40068)",
-    "partNumber": "90363-40068",
-    "description": "Rear Axle Shaft",
-    "status": "Available",
-    "categoryId": "wheels-bearings",
-    "categoryName": "Wheels, Hubs & Bearings",
-    "subcategory": "Wheel & Axle Bearings",
-    "brand": "Toyota Genuine",
-    "origin": "OEM",
-    "vehicles": [
-      "jumbo-hiace"
-    ],
-    "sourceProduct": "Wheels, Hubs & Bearings",
-    "image": null,
-    "price": "NPR 2,100"
-  },
-  {
-    "id": "mat-9",
-    "partName": "Timing Belt (1KD / 2KD / 5L)",
-    "cleanTitle": "Timing Belt (1KD / 2KD / 5L) (13568-39016)",
-    "partNumber": "13568-39016",
-    "description": "97RU25 Camshaft Drive",
-    "status": "Available",
-    "categoryId": "engine-transmission",
-    "categoryName": "Engine & Transmission",
-    "subcategory": "Timing & Drive Belts",
-    "brand": "Toyota Genuine",
-    "origin": "OEM",
-    "vehicles": [
-      "jumbo-hiace"
-    ],
-    "sourceProduct": "Engine & Transmission",
-    "image": null,
-    "price": "NPR 2,850"
-  },
-  {
-    "id": "mat-10",
-    "partName": "Cylinder Head Gasket",
-    "cleanTitle": "Cylinder Head Gasket (11115-54130)",
-    "partNumber": "11115-54130",
-    "description": "Toyota 5L 3.0L Diesel Engine",
-    "status": "Available",
-    "categoryId": "engine-transmission",
-    "categoryName": "Engine & Transmission",
-    "subcategory": "Cylinder Heads & Gaskets",
-    "brand": "Toyota Genuine",
-    "origin": "OEM",
-    "vehicles": [
-      "jumbo-hiace"
-    ],
-    "sourceProduct": "Engine & Transmission",
-    "image": null,
-    "price": "NPR 3,400"
-  },
-  {
-    "id": "mat-11",
-    "partName": "Front Windshield Glass (Laminated)",
-    "cleanTitle": "Front Windshield Glass (Laminated) (56111-26010)",
-    "partNumber": "56111-26010",
-    "description": "Front Windscreen (Laminated Safety Glass)",
+    "partName": "Front Glass",
+    "cleanTitle": "Front Glass",
+    "partNumber": "RH200LFW(Front)",
+    "rawPartNumber": "RH200LFW(Front)",
+    "description": "Toyota Hiace (Body & Glass) • Part No: RH200LFW(Front)",
     "status": "Available",
     "categoryId": "body-glass",
     "categoryName": "Body & Glass",
     "subcategory": "Windshields & Front Glass",
-    "brand": "OEM Certified",
-    "origin": "OEM",
-    "vehicles": [
-      "jumbo-hiace"
-    ],
-    "sourceProduct": "Body & Glass",
-    "image": null,
-    "price": "NPR 7,500"
-  },
-  {
-    "id": "mat-12",
-    "partName": "Left Headlight Assembly",
-    "cleanTitle": "Left Headlight Assembly (81150-26180)",
-    "partNumber": "81150-26180",
-    "description": "Front Left Side (LH)",
-    "status": "Available",
-    "categoryId": "body-glass",
-    "categoryName": "Body & Glass",
-    "subcategory": "Lights & Mirrors",
-    "brand": "OEM Certified",
+    "brand": "Standard OEM Spec",
     "origin": "Aftermarket",
     "vehicles": [
       "jumbo-hiace"
     ],
-    "sourceProduct": "Body & Glass",
+    "sourceProduct": "Front Glass",
     "image": null,
-    "price": "NPR 4,200"
+    "price": ""
+  },
+  {
+    "id": "mat-2",
+    "partName": "Rear Glass",
+    "cleanTitle": "Rear Glass",
+    "partNumber": "RH200 RW(Back)",
+    "rawPartNumber": "RH200 RW(Back)",
+    "description": "Toyota Hiace (Body & Glass) • Part No: RH200 RW(Back)",
+    "status": "Available",
+    "categoryId": "body-glass",
+    "categoryName": "Body & Glass",
+    "subcategory": "Rear Back Glass",
+    "brand": "Standard OEM Spec",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Rear Glass",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-3",
+    "partName": "Rear Glass (Black)",
+    "cleanTitle": "Rear Glass (Black)",
+    "partNumber": "RH200 RW BLACK",
+    "rawPartNumber": "RH200 RW BLACK",
+    "description": "Toyota Hiace (Body & Glass) • Part No: RH200 RW BLACK",
+    "status": "Available",
+    "categoryId": "body-glass",
+    "categoryName": "Body & Glass",
+    "subcategory": "Rear Back Glass",
+    "brand": "Standard OEM Spec",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Rear Glass (Black)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-4",
+    "partName": "Side Glass Set (LH)",
+    "cleanTitle": "Side Glass Set (LH)",
+    "partNumber": "RH200 RD LH",
+    "rawPartNumber": "RH200 RD LH",
+    "description": "Toyota Hiace (Body & Glass) • Part No: RH200 RD LH",
+    "status": "Available",
+    "categoryId": "body-glass",
+    "categoryName": "Body & Glass",
+    "subcategory": "Side Window Glass",
+    "brand": "Standard OEM Spec",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Side Glass Set (LH)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-5",
+    "partName": "Side Glass Set (LH)",
+    "cleanTitle": "Side Glass Set (LH)",
+    "partNumber": "RH200 SR LH",
+    "rawPartNumber": "RH200 SR LH",
+    "description": "Toyota Hiace (Body & Glass) • Part No: RH200 SR LH",
+    "status": "Available",
+    "categoryId": "body-glass",
+    "categoryName": "Body & Glass",
+    "subcategory": "Side Window Glass",
+    "brand": "Standard OEM Spec",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Side Glass Set (LH)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-6",
+    "partName": "Side Glass Set (RH)",
+    "cleanTitle": "Side Glass Set (RH)",
+    "partNumber": "RH200 SR RH",
+    "rawPartNumber": "RH200 SR RH",
+    "description": "Toyota Hiace (Body & Glass) • Part No: RH200 SR RH",
+    "status": "Available",
+    "categoryId": "body-glass",
+    "categoryName": "Body & Glass",
+    "subcategory": "Side Window Glass",
+    "brand": "Standard OEM Spec",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Side Glass Set (RH)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-7",
+    "partName": "Side Glass Set (RH)",
+    "cleanTitle": "Side Glass Set (RH)",
+    "partNumber": "RH200 SF RH",
+    "rawPartNumber": "RH200 SF RH",
+    "description": "Toyota Hiace (Body & Glass) • Part No: RH200 SF RH",
+    "status": "Available",
+    "categoryId": "body-glass",
+    "categoryName": "Body & Glass",
+    "subcategory": "Side Window Glass",
+    "brand": "Standard OEM Spec",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Side Glass Set (RH)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-8",
+    "partName": "Glass Machine (2KD)",
+    "cleanTitle": "Glass Machine (2KD)",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Body & Glass) • 2KD Engine Compatible",
+    "status": "Available",
+    "categoryId": "body-glass",
+    "categoryName": "Body & Glass",
+    "subcategory": "Glass Machines & Rails",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Glass Machine (2KD)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-9",
+    "partName": "Glass Machine (5L)",
+    "cleanTitle": "Glass Machine (5L)",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Body & Glass) • 5L Engine Compatible",
+    "status": "Available",
+    "categoryId": "body-glass",
+    "categoryName": "Body & Glass",
+    "subcategory": "Glass Machines & Rails",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Glass Machine (5L)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-10",
+    "partName": "Sliding Rail",
+    "cleanTitle": "Sliding Rail",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Body & Glass)",
+    "status": "Available",
+    "categoryId": "body-glass",
+    "categoryName": "Body & Glass",
+    "subcategory": "Glass Machines & Rails",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Sliding Rail",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-11",
+    "partName": "Fender Sub Assy (5L / 2KD, LH + RH)",
+    "cleanTitle": "Fender Sub Assy (5L / 2KD, LH + RH)",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Body & Glass) • 2KD Engine Compatible • 5L Engine Compatible",
+    "status": "Available",
+    "categoryId": "body-glass",
+    "categoryName": "Body & Glass",
+    "subcategory": "Body Panels & Fenders",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Fender Sub Assy (5L / 2KD, LH + RH)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-12",
+    "partName": "Air Filter (Hiace Old)",
+    "cleanTitle": "Air Filter (Hiace Old)",
+    "partNumber": "RK 61014",
+    "rawPartNumber": "RK 61014",
+    "description": "Toyota Hiace (Filters) • Hiace Old Model • Part No: RK 61014",
+    "status": "Available",
+    "categoryId": "filters",
+    "categoryName": "Filters",
+    "subcategory": "Air Filters",
+    "brand": "RK Filter",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Air Filter (Hiace Old)",
+    "image": null,
+    "price": ""
   },
   {
     "id": "mat-13",
-    "partName": "Toyota Genuine Universal Joint Kit",
-    "cleanTitle": "Toyota Genuine Universal Joint Kit (04371-60071)",
-    "partNumber": "04371-60071",
-    "description": "Propeller Driveshaft Universal Kit",
+    "partName": "Air Filter (Hiace New)",
+    "cleanTitle": "Air Filter (Hiace New)",
+    "partNumber": "RK 61135",
+    "rawPartNumber": "RK 61135",
+    "description": "Toyota Hiace (Filters) • Hiace New Model • Part No: RK 61135",
+    "status": "Available",
+    "categoryId": "filters",
+    "categoryName": "Filters",
+    "subcategory": "Air Filters",
+    "brand": "RK Filter",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Air Filter (Hiace New)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-14",
+    "partName": "Air Filter Box (Hiace New)",
+    "cleanTitle": "Air Filter Box (Hiace New)",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Filters) • Hiace New Model",
+    "status": "Available",
+    "categoryId": "filters",
+    "categoryName": "Filters",
+    "subcategory": "Filter Sub-Assemblies",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Air Filter Box (Hiace New)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-15",
+    "partName": "Fuel Filter",
+    "cleanTitle": "Fuel Filter",
+    "partNumber": "RK8316",
+    "rawPartNumber": "RK8316",
+    "description": "Toyota Hiace (Filters) • Part No: RK8316",
+    "status": "Available",
+    "categoryId": "filters",
+    "categoryName": "Filters",
+    "subcategory": "Fuel & Oil Filters",
+    "brand": "RK Filter",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Fuel Filter",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-16",
+    "partName": "Oil Filter",
+    "cleanTitle": "Oil Filter",
+    "partNumber": "RK10119",
+    "rawPartNumber": "RK10119",
+    "description": "Toyota Hiace (Filters) • Part No: RK10119",
+    "status": "Available",
+    "categoryId": "filters",
+    "categoryName": "Filters",
+    "subcategory": "Fuel & Oil Filters",
+    "brand": "RK Filter",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Oil Filter",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-17",
+    "partName": "Oil Filter",
+    "cleanTitle": "Oil Filter",
+    "partNumber": "RK10048",
+    "rawPartNumber": "RK10048",
+    "description": "Toyota Hiace (Filters) • Part No: RK10048",
+    "status": "Available",
+    "categoryId": "filters",
+    "categoryName": "Filters",
+    "subcategory": "Fuel & Oil Filters",
+    "brand": "RK Filter",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Oil Filter",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-18",
+    "partName": "Brake Shoe (Hiace New)",
+    "cleanTitle": "Brake Shoe (Hiace New)",
+    "partNumber": "04495-35250",
+    "rawPartNumber": "04495-35250",
+    "description": "Toyota Hiace (Brake System) • Hiace New Model • Part No: 04495-35250",
+    "status": "Available",
+    "categoryId": "brake-system",
+    "categoryName": "Brake System",
+    "subcategory": "Brake Pads & Shoes",
+    "brand": "Toyota / OEM",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Brake Shoe (Hiace New)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-19",
+    "partName": "Brake Shoe (Hiace Old)",
+    "cleanTitle": "Brake Shoe (Hiace Old)",
+    "partNumber": "04495-26240",
+    "rawPartNumber": "04495-26240",
+    "description": "Toyota Hiace (Brake System) • Hiace Old Model • Part No: 04495-26240",
+    "status": "Available",
+    "categoryId": "brake-system",
+    "categoryName": "Brake System",
+    "subcategory": "Brake Pads & Shoes",
+    "brand": "Toyota / OEM",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Brake Shoe (Hiace Old)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-20",
+    "partName": "Brake Pad",
+    "cleanTitle": "Brake Pad",
+    "partNumber": "D2104",
+    "rawPartNumber": "D2104",
+    "description": "Toyota Hiace (Brake System) • Part No: D2104",
+    "status": "Available",
+    "categoryId": "brake-system",
+    "categoryName": "Brake System",
+    "subcategory": "Brake Pads & Shoes",
+    "brand": "Standard OEM Spec",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Brake Pad",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-21",
+    "partName": "Rotor Disc",
+    "cleanTitle": "Rotor Disc",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Brake System)",
+    "status": "Available",
+    "categoryId": "brake-system",
+    "categoryName": "Brake System",
+    "subcategory": "Rotor Discs & Drums",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Rotor Disc",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-22",
+    "partName": "Rotor Disc (Black)",
+    "cleanTitle": "Rotor Disc (Black)",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Brake System)",
+    "status": "Available",
+    "categoryId": "brake-system",
+    "categoryName": "Brake System",
+    "subcategory": "Rotor Discs & Drums",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Rotor Disc (Black)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-23",
+    "partName": "Brake Drum",
+    "cleanTitle": "Brake Drum",
+    "partNumber": "35180",
+    "rawPartNumber": "35180",
+    "description": "Toyota Hiace (Brake System) • Part No: 35180",
+    "status": "Available",
+    "categoryId": "brake-system",
+    "categoryName": "Brake System",
+    "subcategory": "Rotor Discs & Drums",
+    "brand": "Standard OEM Spec",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Brake Drum",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-24",
+    "partName": "Shock Absorber (Front)",
+    "cleanTitle": "Shock Absorber (Front)",
+    "partNumber": "11332033",
+    "rawPartNumber": "11332033",
+    "description": "Toyota Hiace (Suspension & Steering) • Part No: 11332033",
+    "status": "Available",
+    "categoryId": "suspension-steering",
+    "categoryName": "Suspension & Steering",
+    "subcategory": "Shock Absorbers",
+    "brand": "Standard OEM Spec",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Shock Absorber (Front)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-25",
+    "partName": "Shock Absorber (Rear)",
+    "cleanTitle": "Shock Absorber (Rear)",
+    "partNumber": "11332010",
+    "rawPartNumber": "11332010",
+    "description": "Toyota Hiace (Suspension & Steering) • Part No: 11332010",
+    "status": "Available",
+    "categoryId": "suspension-steering",
+    "categoryName": "Suspension & Steering",
+    "subcategory": "Shock Absorbers",
+    "brand": "Standard OEM Spec",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Shock Absorber (Rear)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-26",
+    "partName": "Lower Arm",
+    "cleanTitle": "Lower Arm",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Suspension & Steering)",
+    "status": "Available",
+    "categoryId": "suspension-steering",
+    "categoryName": "Suspension & Steering",
+    "subcategory": "Control Arms",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Lower Arm",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-27",
+    "partName": "Upper Arm",
+    "cleanTitle": "Upper Arm",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Suspension & Steering)",
+    "status": "Available",
+    "categoryId": "suspension-steering",
+    "categoryName": "Suspension & Steering",
+    "subcategory": "Control Arms",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Upper Arm",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-28",
+    "partName": "Power Steering Pump (Hiace New)",
+    "cleanTitle": "Power Steering Pump (Hiace New)",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Suspension & Steering) • Hiace New Model",
+    "status": "Available",
+    "categoryId": "suspension-steering",
+    "categoryName": "Suspension & Steering",
+    "subcategory": "Power Steering",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Power Steering Pump (Hiace New)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-29",
+    "partName": "Power Steering Pump (Hiace Old)",
+    "cleanTitle": "Power Steering Pump (Hiace Old)",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Suspension & Steering) • Hiace Old Model",
+    "status": "Available",
+    "categoryId": "suspension-steering",
+    "categoryName": "Suspension & Steering",
+    "subcategory": "Power Steering",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Power Steering Pump (Hiace Old)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-30",
+    "partName": "Wheel Disc (Blue)",
+    "cleanTitle": "Wheel Disc (Blue)",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Wheels, Hubs & Bearings)",
+    "status": "Available",
+    "categoryId": "wheels-bearings",
+    "categoryName": "Wheels, Hubs & Bearings",
+    "subcategory": "Wheel Discs",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Wheel Disc (Blue)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-31",
+    "partName": "Wheel Disc (Black)",
+    "cleanTitle": "Wheel Disc (Black)",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Wheels, Hubs & Bearings)",
+    "status": "Available",
+    "categoryId": "wheels-bearings",
+    "categoryName": "Wheels, Hubs & Bearings",
+    "subcategory": "Wheel Discs",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Wheel Disc (Black)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-32",
+    "partName": "Hub Bearing (NNN)",
+    "cleanTitle": "Hub Bearing (NNN)",
+    "partNumber": "54KWH02",
+    "rawPartNumber": "54KWH02",
+    "description": "Toyota Hiace (Wheels, Hubs & Bearings) • Part No: 54KWH02",
+    "status": "Available",
+    "categoryId": "wheels-bearings",
+    "categoryName": "Wheels, Hubs & Bearings",
+    "subcategory": "Hub Bearings",
+    "brand": "NNN",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Hub Bearing (NNN)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-33",
+    "partName": "Hub Bearing (White)",
+    "cleanTitle": "Hub Bearing (White)",
+    "partNumber": "54KWH02",
+    "rawPartNumber": "54KWH02",
+    "description": "Toyota Hiace (Wheels, Hubs & Bearings) • Part No: 54KWH02",
+    "status": "Available",
+    "categoryId": "wheels-bearings",
+    "categoryName": "Wheels, Hubs & Bearings",
+    "subcategory": "Hub Bearings",
+    "brand": "Standard OEM Spec",
+    "origin": "Aftermarket",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Hub Bearing (White)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-34",
+    "partName": "Hub Assy (NNN)",
+    "cleanTitle": "Hub Assy (NNN)",
+    "partNumber": "43560-26110",
+    "rawPartNumber": "43560-26110",
+    "description": "Toyota Hiace (Wheels, Hubs & Bearings) • Part No: 43560-26110",
+    "status": "Available",
+    "categoryId": "wheels-bearings",
+    "categoryName": "Wheels, Hubs & Bearings",
+    "subcategory": "Hub Assemblies",
+    "brand": "NNN",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Hub Assy (NNN)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-35",
+    "partName": "Hub Assy (White)",
+    "cleanTitle": "Hub Assy (White)",
+    "partNumber": "43560-26110",
+    "rawPartNumber": "43560-26110",
+    "description": "Toyota Hiace (Wheels, Hubs & Bearings) • Part No: 43560-26110",
+    "status": "Available",
+    "categoryId": "wheels-bearings",
+    "categoryName": "Wheels, Hubs & Bearings",
+    "subcategory": "Hub Assemblies",
+    "brand": "Toyota / OEM",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Hub Assy (White)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-36",
+    "partName": "Hub Assembly (NNN)",
+    "cleanTitle": "Hub Assembly (NNN)",
+    "partNumber": "43560-26110",
+    "rawPartNumber": "43560-26110",
+    "description": "Toyota Hiace (Wheels, Hubs & Bearings) • Part No: 43560-26110",
+    "status": "Available",
+    "categoryId": "wheels-bearings",
+    "categoryName": "Wheels, Hubs & Bearings",
+    "subcategory": "Hub Assemblies",
+    "brand": "NNN",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Hub Assembly (NNN)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-37",
+    "partName": "Cylinder Head (2KD, Hiace New)",
+    "cleanTitle": "Cylinder Head (2KD, Hiace New)",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Engine & Transmission) • 2KD Engine Compatible • Hiace New Model",
+    "status": "Available",
+    "categoryId": "engine-transmission",
+    "categoryName": "Engine & Transmission",
+    "subcategory": "Cylinder Heads & Turbo",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Cylinder Head (2KD, Hiace New)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-38",
+    "partName": "Turbo Core",
+    "cleanTitle": "Turbo Core",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Engine & Transmission)",
+    "status": "Available",
+    "categoryId": "engine-transmission",
+    "categoryName": "Engine & Transmission",
+    "subcategory": "Cylinder Heads & Turbo",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Turbo Core",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-39",
+    "partName": "Gearbox (2KD, Hiace/Vigo)",
+    "cleanTitle": "Gearbox (2KD, Hiace/Vigo)",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Engine & Transmission) • 2KD Engine Compatible • Also fits Hilux Vigo",
+    "status": "Available",
+    "categoryId": "engine-transmission",
+    "categoryName": "Engine & Transmission",
+    "subcategory": "Gearbox & Transmission",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Gearbox (2KD, Hiace/Vigo)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-40",
+    "partName": "Gearbox (5L)",
+    "cleanTitle": "Gearbox (5L)",
+    "partNumber": "",
+    "rawPartNumber": "N/A",
+    "description": "Toyota Hiace (Engine & Transmission) • 5L Engine Compatible",
+    "status": "Available",
+    "categoryId": "engine-transmission",
+    "categoryName": "Engine & Transmission",
+    "subcategory": "Gearbox & Transmission",
+    "brand": "Sajesh Stock",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Gearbox (5L)",
+    "image": null,
+    "price": ""
+  },
+  {
+    "id": "mat-41",
+    "partName": "Timing Belt",
+    "cleanTitle": "Timing Belt",
+    "partNumber": "13568-YZZ01",
+    "rawPartNumber": "13568-YZZ01",
+    "description": "Toyota Hiace (Genuine Items) • Part No: 13568-YZZ01",
     "status": "Available",
     "categoryId": "genuine-items",
     "categoryName": "Genuine Items",
-    "subcategory": "Engine Overhaul & Universal Kits",
+    "subcategory": "Toyota Genuine Belts",
     "brand": "Toyota Genuine",
     "origin": "OEM",
     "vehicles": [
       "jumbo-hiace"
     ],
-    "sourceProduct": "Genuine Items",
+    "sourceProduct": "Timing Belt",
     "image": null,
-    "price": "NPR 2,600"
+    "price": ""
   },
   {
-    "id": "mat-14",
-    "partName": "Front Brake Pad (KYC EV)",
-    "cleanTitle": "Front Brake Pad (KYC EV) (KYC-BP-01)",
-    "partNumber": "KYC-BP-01",
-    "description": "Front Caliper (KYC Electric Van)",
+    "id": "mat-42",
+    "partName": "Fan Belt",
+    "cleanTitle": "Fan Belt",
+    "partNumber": "90080-91206",
+    "rawPartNumber": "90080-91206",
+    "description": "Toyota Hiace (Genuine Items) • Part No: 90080-91206",
     "status": "Available",
-    "categoryId": "brake-system",
-    "categoryName": "Brake System",
-    "subcategory": "Brake Pads & Shoes",
-    "brand": "KYC OEM",
+    "categoryId": "genuine-items",
+    "categoryName": "Genuine Items",
+    "subcategory": "Toyota Genuine Belts",
+    "brand": "Toyota Genuine",
     "origin": "OEM",
     "vehicles": [
-      "kyc-ev"
+      "jumbo-hiace"
     ],
-    "sourceProduct": "Brake System",
+    "sourceProduct": "Fan Belt",
     "image": null,
-    "price": "NPR 2,200"
+    "price": ""
   },
   {
-    "id": "mat-15",
-    "partName": "Front Brake Rotor Disc (DFSK EC36)",
-    "cleanTitle": "Front Brake Rotor Disc (DFSK EC36) (DFSK-RD-01)",
-    "partNumber": "DFSK-RD-01",
-    "description": "Front Wheel Disc (DFSK EC36 Electric)",
+    "id": "mat-43",
+    "partName": "T Washer (2KD)",
+    "cleanTitle": "T Washer (2KD)",
+    "partNumber": "2KD T720A",
+    "rawPartNumber": "2KD T720A",
+    "description": "Toyota Hiace (Genuine Items) • 2KD Engine Compatible • Part No: 2KD T720A",
     "status": "Available",
-    "categoryId": "brake-system",
-    "categoryName": "Brake System",
-    "subcategory": "Rotor Discs & Drums",
-    "brand": "DFSK OEM",
+    "categoryId": "genuine-items",
+    "categoryName": "Genuine Items",
+    "subcategory": "Washers & Bearings",
+    "brand": "Toyota Genuine",
     "origin": "OEM",
     "vehicles": [
-      "dfsk-ev"
+      "jumbo-hiace"
     ],
-    "sourceProduct": "Brake System",
+    "sourceProduct": "T Washer (2KD)",
     "image": null,
-    "price": "NPR 2,900"
+    "price": ""
   },
   {
-    "id": "mat-16",
-    "partName": "Front Brake Pad Set (Foton EV)",
-    "cleanTitle": "Front Brake Pad Set (Foton EV) (FT-BP-01)",
-    "partNumber": "FT-BP-01",
-    "description": "Front Caliper (Foton Electric Van)",
+    "id": "mat-44",
+    "partName": "T Washer (5L)",
+    "cleanTitle": "T Washer (5L)",
+    "partNumber": "5L T037A",
+    "rawPartNumber": "5L T037A",
+    "description": "Toyota Hiace (Genuine Items) • 5L Engine Compatible • Part No: 5L T037A",
     "status": "Available",
-    "categoryId": "brake-system",
-    "categoryName": "Brake System",
-    "subcategory": "Brake Pads & Shoes",
-    "brand": "Foton OEM",
+    "categoryId": "genuine-items",
+    "categoryName": "Genuine Items",
+    "subcategory": "Washers & Bearings",
+    "brand": "Toyota Genuine",
     "origin": "OEM",
     "vehicles": [
-      "foton-ev"
+      "jumbo-hiace"
     ],
-    "sourceProduct": "Brake System",
+    "sourceProduct": "T Washer (5L)",
     "image": null,
-    "price": "NPR 2,300"
+    "price": ""
+  },
+  {
+    "id": "mat-45",
+    "partName": "Ball Bearing",
+    "cleanTitle": "Ball Bearing",
+    "partNumber": "90099-10140",
+    "rawPartNumber": "90099-10140",
+    "description": "Toyota Hiace (Genuine Items) • Part No: 90099-10140",
+    "status": "Available",
+    "categoryId": "genuine-items",
+    "categoryName": "Genuine Items",
+    "subcategory": "Washers & Bearings",
+    "brand": "Toyota Genuine",
+    "origin": "OEM",
+    "vehicles": [
+      "jumbo-hiace"
+    ],
+    "sourceProduct": "Ball Bearing",
+    "image": null,
+    "price": ""
   }
 ]

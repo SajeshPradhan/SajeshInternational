@@ -2,7 +2,7 @@ import { useState, useMemo, useEffect } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import { vehicles } from '../data/vehicleData';
 import { CATEGORIES, filterMaterials, getCategoryCounts, getWhatsAppInquiryUrl } from '../data/materialsData';
-import { CategoryIcon } from '../components/CategoryIcons';
+import { CategoryIcon, DummyPartPlaceholder } from '../components/CategoryIcons';
 
 export default function Vehicles() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -144,7 +144,9 @@ export default function Vehicles() {
     });
     const counts = {};
     allInCat.forEach(m => {
-      counts[m.brand] = (counts[m.brand] || 0) + 1;
+      if (m.brand && m.brand.trim()) {
+        counts[m.brand] = (counts[m.brand] || 0) + 1;
+      }
     });
     return Object.entries(counts).map(([name, count]) => ({ name, count }));
   }, [activeCategory, activeVehicle.id]);
@@ -661,7 +663,7 @@ export default function Vehicles() {
                             />
                           ) : (
                             <div className="boodmo-card-img-placeholder">
-                              <CategoryIcon categoryId={mat.categoryId} size={58} />
+                              <DummyPartPlaceholder categoryId={mat.categoryId} size={58} />
                             </div>
                           )}
                           <span className={`boodmo-origin-tag ${mat.origin === 'OEM' ? 'oem' : 'aftermarket'}`}>
@@ -865,7 +867,7 @@ export default function Vehicles() {
                   <img src={quickViewPart.image} alt={quickViewPart.partName} className="part-modal-img" />
                 ) : (
                   <div className="part-modal-img-placeholder">
-                    <CategoryIcon categoryId={quickViewPart.categoryId} size={80} />
+                    <DummyPartPlaceholder categoryId={quickViewPart.categoryId} size={80} label="Dummy Image • Upload Later" />
                   </div>
                 )}
                 <span className={`modal-origin-badge ${quickViewPart.origin === 'OEM' ? 'oem' : 'aftermarket'}`}>

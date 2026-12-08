@@ -295,3 +295,12 @@ export function CategoryIcon({ categoryId, size = 72, className = '' }) {
       return <GenuineItemsIcon size={size} className={className} />;
   }
 }
+
+export function DummyPartPlaceholder({ categoryId, label = 'Photo Coming Soon', size = 58, compact = false }) {
+  return (
+    <div className={`dummy-part-placeholder ${compact ? 'compact' : ''}`}>
+      <CategoryIcon categoryId={categoryId} size={size} />
+      {!compact && <span className="dummy-part-badge">{label}</span>}
+    </div>
+  );
+}

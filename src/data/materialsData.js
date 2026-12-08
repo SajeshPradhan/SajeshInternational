@@ -2,51 +2,51 @@ export const CATEGORIES = [
   {
     id: 'body-glass',
     name: 'Body & Glass',
-    description: 'Windshields, window glasses, rear glasses, headlights, tail lamps, mirrors, doors, bumpers, show grills & body panels.',
+    description: 'Front windshields, rear glasses, side glass sets (LH/RH), glass machines, sliding rails & fender sub assemblies.',
     badge: 'Exterior & Vision',
-    subcategories: ['Windshields & Front Glass', 'Side Window Glass', 'Rear Back Glass', 'Lights & Mirrors', 'Bumpers & Body Panels']
+    subcategories: ['Windshields & Front Glass', 'Rear Back Glass', 'Side Window Glass', 'Glass Machines & Rails', 'Body Panels & Fenders']
   },
   {
     id: 'filters',
     name: 'Filters',
-    description: 'Air filters, cabin A/C filters, fuel filters, oil filters, element sub-assemblies & air intake boxes.',
+    description: 'Air filters (Hiace Old & New), air filter boxes, fuel filters & oil filters.',
     badge: 'Filtration',
-    subcategories: ['Air Filters', 'Cabin A/C Filters', 'Fuel & Oil Filters', 'Filter Sub-Assemblies']
+    subcategories: ['Air Filters', 'Filter Sub-Assemblies', 'Fuel & Oil Filters']
   },
   {
     id: 'brake-system',
     name: 'Brake System',
-    description: 'Brake pads, rear brake shoes, front rotor discs, brake drums, calipers, wheel cylinders & master cylinders.',
+    description: 'Brake shoes (Hiace New & Old), brake pads, rotor discs (standard & black) & brake drums.',
     badge: 'Safety & Braking',
-    subcategories: ['Brake Pads & Shoes', 'Rotor Discs & Drums', 'Brake Cylinders & Hydraulics']
+    subcategories: ['Brake Pads & Shoes', 'Rotor Discs & Drums']
   },
   {
     id: 'suspension-steering',
     name: 'Suspension & Steering',
-    description: 'Front & rear shock absorbers, stabilizer bars, lower & upper control arms, tie rod ends, rack ends & rubber bushes.',
+    description: 'Front & rear shock absorbers, lower arms, upper arms & power steering pumps (Hiace New & Old).',
     badge: 'Ride & Handling',
-    subcategories: ['Shock Absorbers', 'Control Arms & Links', 'Stabilizer Bars & Bushings', 'Steering & Tie Rods']
+    subcategories: ['Shock Absorbers', 'Control Arms', 'Power Steering']
   },
   {
     id: 'wheels-bearings',
     name: 'Wheels, Hubs & Bearings',
-    description: 'Front & rear hub assemblies, wheel bearings, axle bearings, wheel discs, wheel nuts & hub studs.',
+    description: 'Wheel discs (Blue & Black), hub bearings (NNN & White) & complete hub assemblies.',
     badge: 'Drivetrain & Hubs',
-    subcategories: ['Hub Assemblies', 'Wheel & Axle Bearings', 'Wheel Discs & Accessories']
+    subcategories: ['Wheel Discs', 'Hub Bearings', 'Hub Assemblies']
   },
   {
     id: 'engine-transmission',
     name: 'Engine & Transmission',
-    description: 'Cylinder heads, timing belts, alternators, gearbox assemblies, head gaskets, turbos, clutch discs & power pumps.',
+    description: 'Cylinder heads (2KD), turbo cores & gearbox assemblies (2KD Hiace/Vigo & 5L).',
     badge: 'Powertrain',
-    subcategories: ['Timing & Drive Belts', 'Cylinder Heads & Gaskets', 'Alternators & Pumps', 'Gearbox & Transmission']
+    subcategories: ['Cylinder Heads & Turbo', 'Gearbox & Transmission']
   },
   {
     id: 'genuine-items',
     name: 'Genuine Items',
-    description: '100% Certified Toyota Genuine Parts, OEM Taiho bearings, genuine oil seals, timing belts, universal kits & thrust washers.',
+    description: '100% Genuine Toyota timing belts, fan belts, T washers (2KD & 5L) & ball bearings.',
     badge: 'OEM Certified',
-    subcategories: ['Toyota Genuine Belts & Seals', 'Genuine Taiho Bearings', 'Engine Overhaul & Universal Kits']
+    subcategories: ['Toyota Genuine Belts', 'Washers & Bearings']
   }
 ];
 
