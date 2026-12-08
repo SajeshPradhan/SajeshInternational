@@ -102,45 +102,48 @@ export default function Products() {
 
       <div className="products-grid">
         {filteredProducts.length > 0 ? (
-          filteredProducts.map(item => (
-            <div key={item.id} className="product-card">
-              <Link to={`/products/${item.id}`} className="product-image-container" style={{ textDecoration: 'none' }}>
-                {item.image ? (
-                  <img src={item.image} alt={item.partName} className="product-image" />
-                ) : (
-                  <DummyPartPlaceholder categoryId={item.categoryId} size={64} />
-                )}
-              </Link>
-
-              <div className="product-meta">
-                <span className="product-category-text">{item.categoryName}</span>
-                {item.partNumber ? (
-                  <span className="product-partno-chip">#{item.partNumber}</span>
-                ) : (
-                  <span className="product-rating">{item.origin}</span>
-                )}
-              </div>
-
-              <div className="product-title">{item.partName}</div>
-              <div className="product-sub-meta">{item.subcategory}</div>
-
-              <div className="product-footer" style={{ display: 'flex', gap: '0.5rem' }}>
-                <Link to={`/products/${item.id}`} className="btn-primary" style={{ flex: 1, textAlign: 'center' }}>
-                  View Details
+          filteredProducts.map(item => {
+            const isAvailable = item.status === 'Available';
+            return (
+              <div key={item.id} className="product-card">
+                <Link to={`/products/${item.id}`} className="product-image-container" style={{ textDecoration: 'none' }}>
+                  {item.image ? (
+                    <img src={item.image} alt={item.partName} className="product-image" />
+                  ) : (
+                    <DummyPartPlaceholder categoryId={item.categoryId} size={64} compact />
+                  )}
                 </Link>
-                <a
-                  href={getWhatsAppInquiryUrl(item, 'Toyota Hiace 3.0L')}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-secondary"
-                  style={{ width: 'auto', padding: '0.7rem 0.9rem', display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}
-                  title="Inquire on WhatsApp"
-                >
-                  <i className="fa-brands fa-whatsapp"></i>
-                </a>
+
+                <div className="product-meta">
+                  <span className={`boodmo-stock-status ${isAvailable ? 'available' : 'inquire'}`}>
+                    ● {isAvailable ? 'In Stock' : 'Inquire'}
+                  </span>
+                </div>
+
+                <Link to={`/products/${item.id}`} className="product-title" style={{ textDecoration: 'none', color: 'inherit' }}>
+                  {item.partName}
+                </Link>
+
+                {item.partNumber && (
+                  <div className="boodmo-card-partno">
+                    Part No: <span>{item.partNumber}</span>
+                  </div>
+                )}
+
+                <div className="product-footer" style={{ marginTop: 'auto', paddingTop: '0.75rem' }}>
+                  <a
+                    href={getWhatsAppInquiryUrl(item, 'Toyota Hiace 3.0L')}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-boodmo-inquire"
+                    style={{ width: '100%' }}
+                  >
+                    <i className="fa-brands fa-whatsapp"></i> Inquire
+                  </a>
+                </div>
               </div>
-            </div>
-          ))
+            );
+          })
         ) : (
           <div style={{ padding: '2rem', textAlign: 'center', gridColumn: '1 / -1' }}>
             <p style={{ fontSize: '1.2rem', color: 'var(--color-text-secondary)' }}>

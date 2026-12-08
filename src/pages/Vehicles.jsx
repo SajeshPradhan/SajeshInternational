@@ -38,7 +38,6 @@ export default function Vehicles() {
 
   // Detail / Quick View Modal
   const [quickViewPart, setQuickViewPart] = useState(null);
-  const [copiedPartId, setCopiedPartId] = useState(null);
 
   // Sync subcategory param
   useEffect(() => {
@@ -166,12 +165,6 @@ export default function Vehicles() {
     const aftermarket = allInCat.filter(m => m.origin === 'Aftermarket').length;
     return { oem, aftermarket };
   }, [activeCategory, activeVehicle.id]);
-
-  const handleCopyPartName = (mat) => {
-    navigator.clipboard?.writeText(mat.partName);
-    setCopiedPartId(mat.id);
-    setTimeout(() => setCopiedPartId(null), 2000);
-  };
 
   return (
     <div className="vehicles-page-wrapper">
@@ -647,7 +640,6 @@ export default function Vehicles() {
                   {materials.map(mat => {
                     const isAvailable = mat.status === 'Available';
                     const whatsAppUrl = getWhatsAppInquiryUrl(mat, activeVehicle.name);
-                    const isCopied = copiedPartId === mat.id;
 
                     return (
                       <div key={mat.id} className="boodmo-product-card">
@@ -667,23 +659,14 @@ export default function Vehicles() {
                             />
                           ) : (
                             <div className="boodmo-card-img-placeholder">
-                              <DummyPartPlaceholder categoryId={mat.categoryId} size={58} />
+                              <DummyPartPlaceholder categoryId={mat.categoryId} size={64} compact />
                             </div>
-                          )}
-                          <span className={`boodmo-origin-tag ${mat.origin === 'OEM' ? 'oem' : 'aftermarket'}`}>
-                            {mat.origin}
-                          </span>
-                          {mat.partNumber && (
-                            <span className="boodmo-partno-overlay">
-                              #{mat.partNumber}
-                            </span>
                           )}
                         </div>
 
-                        {/* Part Card Details */}
+                        {/* Part Card Details (Clean: Status, Name, Part No., Inquire) */}
                         <div className="boodmo-card-body">
                           <div className="boodmo-card-header">
-                            <span className="boodmo-brand-name">{mat.brand}</span>
                             <span className={`boodmo-stock-status ${isAvailable ? 'available' : 'inquire'}`}>
                               ● {isAvailable ? 'In Stock' : 'Inquire'}
                             </span>
@@ -696,50 +679,22 @@ export default function Vehicles() {
                             {mat.cleanTitle || mat.partName}
                           </h3>
 
-                          {/* Fitment & Description */}
-                          <div className="boodmo-card-desc">
-                            {mat.description}
-                          </div>
-
-                          {/* Pricing & Inquiry Row */}
-                          <div className="boodmo-card-price-row">
-                            <div className="boodmo-price-info">
-                              <span className="price-label">Price:</span>
-                              <span className="price-val">Wholesale / Inquire</span>
+                          {mat.partNumber && (
+                            <div className="boodmo-card-partno">
+                              Part No: <span>{mat.partNumber}</span>
                             </div>
-                            <span className="boodmo-delivery-tag">
-                              Banasthali Stock
-                            </span>
-                          </div>
+                          )}
 
-                          {/* Card Action Buttons */}
-                          <div className="boodmo-card-actions">
+                          <div className="boodmo-card-actions" style={{ marginTop: 'auto', paddingTop: '0.75rem' }}>
                             <a
                               href={whatsAppUrl}
                               target="_blank"
                               rel="noopener noreferrer"
                               className="btn-boodmo-inquire"
+                              style={{ width: '100%' }}
                             >
                               <i className="fa-brands fa-whatsapp"></i> Inquire
                             </a>
-
-                            <button
-                              type="button"
-                              onClick={() => handleCopyPartName(mat)}
-                              className={`btn-boodmo-copy ${isCopied ? 'copied' : ''}`}
-                              title="Copy part name"
-                            >
-                              {isCopied ? '✓' : 'Copy'}
-                            </button>
-
-                            <button
-                              type="button"
-                              onClick={() => setQuickViewPart(mat)}
-                              className="btn-boodmo-quickview"
-                              title="View details & specs"
-                            >
-                              🔍
-                            </button>
                           </div>
                         </div>
                       </div>

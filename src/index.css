@@ -2648,6 +2648,19 @@ h3 {
   margin-bottom: 0.75rem;
 }
 
+.boodmo-card-partno {
+  font-size: 0.85rem;
+  color: #475569;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.boodmo-card-partno span {
+  font-family: monospace;
+  font-weight: 700;
+  color: #0f172a;
+}
+
 /* Home Categories Grid */
 .home-categories-grid {
   display: grid;
