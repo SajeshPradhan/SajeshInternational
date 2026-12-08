@@ -74,6 +74,10 @@ export default function Vehicles() {
       params.delete('sub');
     }
     setSearchParams(params);
+    setMaterialSearchText('');
+    setSelectedOrigin('all');
+    setSelectedBrand('all');
+    setAvailableOnly(false);
   };
 
   const handleBackToCategories = () => {
